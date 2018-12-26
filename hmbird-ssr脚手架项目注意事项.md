@@ -1,18 +1,23 @@
-## 如何使用
-````
+# 使用说明
+## 安装
+```
 npm i -g hmbird-cli
 hmbird init testDemo
-```
-## 客户端项目启动方式
-```
-npm run dev  or  npm run dev xxx 启动某一个项目
 
 ```
+
+## 客户端项目启动方式
+
+```
+npm run dev  or  npm run dev xxx 启动某一个项目
+```
+
 ## 服务端渲染启动方式
 ```
 npm run build  //服务端渲染时入口文件为编译过后的代码，需要先执行构建命令
 npm start
 ```
+
 ## eslint代码校验失败时如何统一处理
 ```
 npm run lint //会自动去fix page目录和component目录下的eslint错误项
@@ -41,4 +46,5 @@ npm run output 或者 npm run output xxx 导出某一个项目静态资源
 module.exports = {
     ssrPageFilter:['favicon.ico','vendor','images'] // 过滤掉不需要服务端渲染的页面 默认favicon.ico vendor images不要动  
 }
+
 ```
